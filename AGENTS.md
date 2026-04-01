@@ -5,7 +5,14 @@ This file guides automated coding agents (Cursor, Copilot, etc.) working in this
 ## Project
 
 - **Name:** Portal
+- **Purpose:** Store real estate documents (uploads, metadata, secure access) and support **property comparison** (side-by-side views, comparable fields, and any scoring or filtering the product defines).
 - **Stack:** Not yet defined in-repo; add language, framework, and package manager here as the project grows.
+
+### Domain notes for agents
+
+- Treat **document storage** and **property comparison** as first-class concerns: avoid designs that make one impossible without the other if both are in scope.
+- Prefer clear separation between document blobs/files, metadata, and property records so comparison logic can stay stable as storage changes.
+- **Privacy:** real estate documents may contain PII; follow least-privilege access, encryption at rest/in transit as the stack allows, and never log or commit sensitive content.
 
 ## Workflow
 
